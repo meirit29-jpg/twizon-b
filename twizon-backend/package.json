@@ -1,0 +1,18 @@
+{
+  "name": "twizon-backend",
+  "version": "0.1.0",
+  "description": "Twizon real backend + real database. Local dev uses Node's built-in node:sqlite (zero dependencies). Production / Vercel deployment uses PostgreSQL via the \"pg\" package.",
+  "main": "api/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "reset": "rm -f data/twizon.db* && node src/seed.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
